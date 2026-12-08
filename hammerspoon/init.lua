@@ -21,6 +21,7 @@ IM_Specialist.config = {
     english_apps = {
         ["com.github.wez.wezterm"]    = true,  -- WezTerm
         ["com.apple.Terminal"]        = true,  -- 系统终端
+        ["com.superlogical.rex"]        = true,  -- 系统终端
     },
 
     delay = 0.2,
