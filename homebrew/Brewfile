@@ -26,8 +26,6 @@ brew "gh"
 brew "git"
 # Syntax-highlighting pager for git and diff output
 brew "git-delta"
-# Open source programming language to build simple/reliable/efficient software
-brew "go"
 # Lightweight and flexible command-line JSON processor
 brew "jq"
 # Fast Cross-Platform Package Manager
@@ -56,20 +54,27 @@ brew "laishulu/homebrew/macism"
 cask "nikitabobko/tap/aerospace"
 # Android SDK component
 cask "android-platform-tools"
+# Agent orchestration platform
+cask "antigravity"
 # Virtual Audio Driver
 cask "blackhole-2ch"
-# Tool to list all active shortcuts of the current application
+# OpenAI's official ChatGPT desktop app
+cask "chatgpt"
 cask "cheatsheet"
 # Automated testing of webapps for Google Chrome
 cask "chromedriver"
+# Terminal-based AI coding assistant
+cask "claude-code"
 # English dictionary
 cask "eudic"
 # Web browser
 cask "firefox"
+# Monospaced coding face with a tall lowercase and programming ligatures
 cask "font-jetbrains-mono"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Ligature-free coding font with conventional forms, CJK glyphs and terminal icons
 cask "font-maple-mono-normal-nl-nf-cn"
-cask "font-meslo-lg-nerd-font"
 # Desktop client for GitHub repositories
 cask "github"
 # Web browser
@@ -84,26 +89,26 @@ cask "itsycal"
 cask "localsend"
 # File system integration
 cask "macfuse"
+# Model gateway for AI coding agents
+cask "magpie"
 # Tool to control external monitor brightness & volume
 cask "monitorcontrol"
 # Smooths scrolling and set mouse scroll directions independently
 cask "mos"
-# IDE for professional Python development
-cask "pycharm"
 # Peer to peer Bitorrent client
 cask "qbittorrent"
-# Instant messaging tool
-cask "qq"
+# Terminal multiplexer with persistent sessions
+cask "rex-app"
 # Screenshot measurement and annotation tool
 cask "shottr"
 # Customizable email client
 cask "thunderbird"
 # Open-source code editor
 cask "visual-studio-code"
-# JavaScript IDE
-cask "webstorm"
 # GPU-accelerated cross-platform terminal emulator and multiplexer
 cask "wezterm@nightly"
+# Multiplayer code editor
+cask "zed"
 vscode "af4jm.vscode-m3u"
 vscode "ahmadalli.vscode-nginx-conf"
 vscode "alanmbarr.quotify"
@@ -130,7 +135,6 @@ vscode "kamikillerto.vscode-colorize"
 vscode "mechatroner.rainbow-csv"
 vscode "ms-azuretools.vscode-containers"
 vscode "ms-ceintl.vscode-language-pack-zh-hans"
-vscode "ms-kubernetes-tools.vscode-kubernetes-tools"
 vscode "ms-vscode-remote.remote-containers"
 vscode "ms-vscode-remote.remote-ssh"
 vscode "ms-vscode-remote.remote-ssh-edit"
@@ -150,6 +154,5 @@ vscode "unifiedjs.vscode-mdx"
 vscode "usernamehw.indent-one-space"
 vscode "viablelab.bracket-padder"
 vscode "vscodevim.vim"
-go "golang.org/x/tools/gopls"
 npm "@bitwarden/cli"
 npm "corepack"
